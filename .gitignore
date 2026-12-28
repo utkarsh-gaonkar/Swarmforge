@@ -1,10 +1,21 @@
-@"
+# Dependencies
 node_modules/
+
+# Temp & local caches
 tmp/
+.cache/
+*.log
+
+# Archives & source zips
+*.zip
+
+# Environment & credentials
 .env
 .env.*
 !.env.example
-swarmforge-src.zip
-*.log
+
+# OS / Editor artifacts
 .DS_Store
-"@ | Set-Content -Path .gitignore -Encoding ascii
+Thumbs.db
+.vscode/
+.idea/
